@@ -11,6 +11,6 @@ window.POD_MESSENGER = 'https://m.me/TEN_PAGE_CUA_BAN';
 // TUYỆT ĐỐI không dán service_role / secret key vào đây.
 // Để trống thì website dùng dữ liệu dự phòng trong thư mục data/.
 window.POD_SUPABASE = {
-  url: '',
-  anonKey: ''
+  url: 'https://bbdbnljindhkiqrnkkth.supabase.co',
+  anonKey: 'sb_publishable_8Jg5UgJkyCUZK8S_J1EdMw_jpqnnfS7'
 };
