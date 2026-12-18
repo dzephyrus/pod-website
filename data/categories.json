@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {
+      "id": "t-shirts",
+      "name": "T-Shirts",
+      "name_vi": "Áo thun"
+    },
+    {
+      "id": "hoodies",
+      "name": "Hoodies & Sweatshirts",
+      "name_vi": "Hoodie & Áo nỉ"
+    },
+    {
+      "id": "bags",
+      "name": "Bags",
+      "name_vi": "Túi"
+    },
+    {
+      "id": "accessories",
+      "name": "Accessories",
+      "name_vi": "Phụ kiện"
+    },
+    {
+      "id": "home",
+      "name": "Home & Living",
+      "name_vi": "Nhà cửa"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+# Cấu hình trang quản trị (Sveltia CMS) — mở tại /admin/
+backend:
+  name: github
+  repo: dzephyrus/pod-website
+  branch: main
+  commit_messages:
+    update: "CMS: cập nhật {{slug}}"
+
+site_url: https://dzephyrus.github.io/pod-website/
+display_url: https://dzephyrus.github.io/pod-website/
+locale: vi
+
+media_folder: img/uploads
+public_folder: img/uploads
+
+collections:
+  - name: catalog
+    label: Cửa hàng
+    files:
+      - name: products
+        label: Sản phẩm
+        file: data/products.json
+        format: json
+        fields:
+          - name: products
+            label: Danh sách sản phẩm
+            label_singular: Sản phẩm
+            widget: list
+            summary: "{{fields.name}} — {{fields.price}}"
+            collapsed: true
+            fields:
+              - { name: id, label: "Mã URL (không dấu, gạch ngang, vd: ao-thun-basic)", widget: string, pattern: ['^[a-z0-9-]+$', 'Chỉ dùng chữ thường không dấu, số và dấu gạch ngang'] }
+              - { name: published, label: "Hiển thị trên web", widget: boolean, default: true }
+              - { name: name, label: "Tên (tiếng Anh)", widget: string }
+              - { name: name_vi, label: "Tên (tiếng Việt)", widget: string, required: false }
+              - name: category
+                label: Danh mục
+                widget: relation
+                collection: catalog
+                file: categories
+                value_field: "categories.*.id"
+                search_fields: ["categories.*.name"]
+                display_fields: ["categories.*.name"]
+              - { name: price, label: "Giá hiển thị (vd: $13.49 hoặc 250.000đ)", widget: string }
+              - { name: label, label: "Nhãn trên ảnh", widget: select, options: ["", "New", "Sale", "Hot"], default: "", required: false }
+              - { name: featured, label: "Hiện ở trang chủ (tab)", widget: select, multiple: true, required: false, options: [{ label: "Bán chạy", value: best-sellers }, { label: "Mới về", value: new-arrivals }, { label: "Nổi bật", value: hot-sales }] }
+              - { name: images, label: "Ảnh sản phẩm (ảnh đầu tiên là ảnh chính)", widget: list, field: { name: image, label: Ảnh, widget: image } }
+              - { name: sku, label: SKU, widget: string, required: false }
+              - { name: print_area, label: "Vùng in (vd: Front, Back)", widget: string, required: false }
+              - { name: tags, label: "Tag (cách nhau bằng dấu phẩy)", widget: list, required: false }
+              - { name: styles, label: "Kiểu in (vd: One side, Both sides)", widget: list, required: false }
+              - { name: colors, label: "Màu", widget: list, required: false }
+              - { name: sizes, label: "Size", widget: list, required: false }
+              - { name: print_styles, label: "Công nghệ in (vd: DTF, DTG)", widget: list, required: false }
+              - { name: production_time, label: "Thời gian sản xuất", widget: string, default: "2–4 days", required: false }
+              - { name: description, label: "Mô tả (tiếng Anh)", widget: text, required: false }
+              - { name: description_vi, label: "Mô tả (tiếng Việt)", widget: text, required: false }
+      - name: categories
+        label: Danh mục
+        file: data/categories.json
+        format: json
+        fields:
+          - name: categories
+            label: Danh sách danh mục
+            label_singular: Danh mục
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: id, label: "Mã (không dấu, vd: t-shirts)", widget: string }
+              - { name: name, label: "Tên (tiếng Anh)", widget: string }
+              - { name: name_vi, label: "Tên (tiếng Việt)", widget: string, required: false }

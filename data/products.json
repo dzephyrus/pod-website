@@ -1,0 +1,347 @@
+{
+  "products": [
+    {
+      "id": "wash-sweatshirt",
+      "published": true,
+      "name": "Wash Sweatshirt",
+      "name_vi": "Áo nỉ Wash",
+      "category": "hoodies",
+      "price": "$13.49",
+      "label": "New",
+      "featured": [
+        "best-sellers",
+        "new-arrivals"
+      ],
+      "images": [
+        "img/shop-details/product-big-2.png",
+        "img/shop-details/product-big-3.png",
+        "img/shop-details/product-big.png",
+        "img/shop-details/product-big-4.png"
+      ],
+      "sku": "POD-SWS-001",
+      "print_area": "Front, Back",
+      "tags": [
+        "Unisex",
+        "Cotton"
+      ],
+      "styles": [
+        "One side",
+        "Both sides"
+      ],
+      "colors": [
+        "Black",
+        "Grey",
+        "Natural",
+        "Pink",
+        "Brown"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "print_styles": [
+        "DTF",
+        "DTG"
+      ],
+      "production_time": "2–4 days",
+      "description": "Soft, vintage-washed sweatshirt with a relaxed fit. Your design is printed on the front and/or back using DTF or DTG for vivid, long-lasting colors.\nMaterial: 100% cotton fleece.",
+      "description_vi": "Áo nỉ wash phong cách vintage, form rộng thoải mái. Thiết kế được in mặt trước và/hoặc mặt sau bằng DTF hoặc DTG cho màu sắc tươi và bền.\nChất liệu: 100% cotton nỉ."
+    },
+    {
+      "id": "pique-biker-jacket",
+      "published": true,
+      "name": "Piqué Biker Jacket",
+      "name_vi": "Áo khoác Piqué",
+      "category": "hoodies",
+      "price": "$67.24",
+      "label": "",
+      "featured": [
+        "hot-sales"
+      ],
+      "images": [
+        "img/product/product-2.jpg"
+      ],
+      "sku": "POD-PIQUE-BIKE",
+      "print_area": "Front",
+      "tags": [],
+      "styles": [
+        "One side",
+        "Both sides"
+      ],
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "print_styles": [
+        "DTF",
+        "DTG"
+      ],
+      "production_time": "2–4 days",
+      "description": "",
+      "description_vi": ""
+    },
+    {
+      "id": "canvas-sneakers",
+      "published": true,
+      "name": "Canvas Sneakers",
+      "name_vi": "Giày sneaker canvas",
+      "category": "accessories",
+      "price": "$43.48",
+      "label": "Sale",
+      "featured": [
+        "new-arrivals"
+      ],
+      "images": [
+        "img/product/product-3.jpg"
+      ],
+      "sku": "POD-CANVAS-SNE",
+      "print_area": "Front",
+      "tags": [],
+      "styles": [],
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "sizes": [
+        "39",
+        "40",
+        "41",
+        "42",
+        "43"
+      ],
+      "print_styles": [
+        "DTF",
+        "DTG"
+      ],
+      "production_time": "2–4 days",
+      "description": "",
+      "description_vi": ""
+    },
+    {
+      "id": "suede-overshirt",
+      "published": true,
+      "name": "Suede Overshirt",
+      "name_vi": "Áo sơ mi khoác da lộn",
+      "category": "hoodies",
+      "price": "$60.90",
+      "label": "",
+      "featured": [
+        "hot-sales"
+      ],
+      "images": [
+        "img/product/product-4.jpg"
+      ],
+      "sku": "POD-SUEDE-OVER",
+      "print_area": "Front",
+      "tags": [],
+      "styles": [],
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "print_styles": [
+        "DTF",
+        "DTG"
+      ],
+      "production_time": "2–4 days",
+      "description": "",
+      "description_vi": ""
+    },
+    {
+      "id": "leather-backpack",
+      "published": true,
+      "name": "Leather Backpack",
+      "name_vi": "Balo da",
+      "category": "bags",
+      "price": "$31.37",
+      "label": "",
+      "featured": [
+        "new-arrivals"
+      ],
+      "images": [
+        "img/product/product-7.jpg"
+      ],
+      "sku": "POD-LEATHER-BA",
+      "print_area": "Front",
+      "tags": [],
+      "styles": [],
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "sizes": [],
+      "print_styles": [
+        "DTF",
+        "DTG"
+      ],
+      "production_time": "2–4 days",
+      "description": "",
+      "description_vi": ""
+    },
+    {
+      "id": "contrast-pocket-tee",
+      "published": true,
+      "name": "T-shirt Contrast Pocket",
+      "name_vi": "Áo thun túi phối màu",
+      "category": "t-shirts",
+      "price": "$49.66",
+      "label": "New",
+      "featured": [
+        "new-arrivals",
+        "best-sellers"
+      ],
+      "images": [
+        "img/product/product-5.jpg"
+      ],
+      "sku": "POD-CONTRAST-P",
+      "print_area": "Front",
+      "tags": [],
+      "styles": [
+        "One side",
+        "Both sides"
+      ],
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "print_styles": [
+        "DTF",
+        "DTG"
+      ],
+      "production_time": "2–4 days",
+      "description": "",
+      "description_vi": ""
+    },
+    {
+      "id": "basic-flowing-scarf",
+      "published": true,
+      "name": "Basic Flowing Scarf",
+      "name_vi": "Khăn choàng",
+      "category": "accessories",
+      "price": "$26.28",
+      "label": "Sale",
+      "featured": [
+        "hot-sales"
+      ],
+      "images": [
+        "img/product/product-6.jpg"
+      ],
+      "sku": "POD-BASIC-FLOW",
+      "print_area": "Front",
+      "tags": [],
+      "styles": [],
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "sizes": [],
+      "print_styles": [
+        "DTF",
+        "DTG"
+      ],
+      "production_time": "2–4 days",
+      "description": "",
+      "description_vi": ""
+    },
+    {
+      "id": "classic-polo",
+      "published": true,
+      "name": "Classic Polo Shirt",
+      "name_vi": "Áo polo cổ điển",
+      "category": "t-shirts",
+      "price": "$22.00",
+      "label": "",
+      "featured": [
+        "best-sellers"
+      ],
+      "images": [
+        "img/product/product-8.jpg"
+      ],
+      "sku": "POD-CLASSIC-PO",
+      "print_area": "Front",
+      "tags": [],
+      "styles": [
+        "One side",
+        "Both sides"
+      ],
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "print_styles": [
+        "DTF",
+        "DTG"
+      ],
+      "production_time": "2–4 days",
+      "description": "",
+      "description_vi": ""
+    },
+    {
+      "id": "graphic-tee",
+      "published": true,
+      "name": "Graphic T-Shirt",
+      "name_vi": "Áo thun in hình",
+      "category": "t-shirts",
+      "price": "$12.99",
+      "label": "Hot",
+      "featured": [
+        "best-sellers",
+        "hot-sales"
+      ],
+      "images": [
+        "img/product/product-9.jpg"
+      ],
+      "sku": "POD-GRAPHIC-TE",
+      "print_area": "Front",
+      "tags": [],
+      "styles": [
+        "One side",
+        "Both sides"
+      ],
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "print_styles": [
+        "DTF",
+        "DTG"
+      ],
+      "production_time": "2–4 days",
+      "description": "",
+      "description_vi": ""
+    }
+  ]
+}

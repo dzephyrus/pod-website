@@ -228,3 +228,18 @@ body.pod-no-cart .pod-cart-only{display:none!important}
 .shop__sidebar__tags a{color:#4b5563;background:#eef0f3}
 .shop__sidebar__search form input{color:#111;border-color:#d1d5db}
 .shop__sidebar__search form input::placeholder{color:#6b7280}
+
+/* ============================================================
+   SHOP — dữ liệu từ JSON
+   ============================================================ */
+.shop__sidebar__categories ul#pod-shop-cats{height:auto;max-height:none;padding:0;margin:0}
+#pod-shop-cats a.pod-active{color:var(--brand-500);font-weight:700}
+/* Tạm ẩn các bộ lọc chưa dùng (Branding, Price, Size, Colors, Tags) */
+#accordionExample > .card + .card{display:none}
+.shop__product__option__right{display:none}
+.product__item__pic{background-size:cover;background-position:center}
+
+/* Menu tiếng Việt dài hơn -> thu khoảng cách để không xuống dòng */
+.header__menu ul li a{white-space:nowrap}
+html[lang="vi"] .header__menu ul li{margin-right:28px}
+@media (min-width:992px) and (max-width:1199px){html[lang="vi"] .header__menu ul li{margin-right:16px}}
