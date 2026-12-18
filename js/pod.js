@@ -71,7 +71,9 @@
     });
   }
   function fromSupabase(cfg) {
-    var h = { apikey: cfg.anonKey, Authorization: 'Bearer ' + cfg.anonKey };
+    // Key mới (sb_publishable_...) chỉ gửi qua header apikey; key cũ (JWT) gửi thêm Authorization
+    var h = { apikey: cfg.anonKey };
+    if (/^eyJ/.test(cfg.anonKey)) h.Authorization = 'Bearer ' + cfg.anonKey;
     var base = cfg.url.replace(/\/+$/, '') + '/rest/v1/';
     return $.when(
       $.ajax({ url: base + 'products?select=*&published=eq.true&order=sort.asc,created_at.desc', headers: h, dataType: 'json' }),
