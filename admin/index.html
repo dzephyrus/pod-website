@@ -1,12 +1,92 @@
 <!doctype html>
-<html lang="en">
+<html lang="vi">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="noindex" />
-  <title>Quản trị nội dung</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Quản trị — YOUR BRAND</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/font-awesome.min.css">
+  <link rel="stylesheet" href="admin.css">
 </head>
 <body>
-  <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
+  <!-- ============ ĐĂNG NHẬP ============ -->
+  <section id="login" class="login" hidden>
+    <form class="login-box" id="login-form" autocomplete="on">
+      <div class="login-logo">YOUR<span>BRAND</span></div>
+      <p class="login-sub">Đăng nhập trang quản trị</p>
+      <label>Email<input type="email" name="email" required autocomplete="username"></label>
+      <label>Mật khẩu<input type="password" name="password" required autocomplete="current-password"></label>
+      <button type="submit" class="btn btn-primary btn-block">Đăng nhập</button>
+      <a href="#" id="forgot" class="login-link">Quên mật khẩu?</a>
+      <div class="login-msg" id="login-msg"></div>
+    </form>
+    <a class="login-back" href="../index.html"><i class="fa fa-arrow-left"></i> Về website</a>
+  </section>
+
+  <!-- ============ ĐẶT MẬT KHẨU MỚI ============ -->
+  <section id="reset" class="login" hidden>
+    <form class="login-box" id="reset-form">
+      <div class="login-logo">YOUR<span>BRAND</span></div>
+      <p class="login-sub">Đặt mật khẩu mới</p>
+      <label>Mật khẩu mới<input type="password" name="password" minlength="8" required autocomplete="new-password"></label>
+      <button type="submit" class="btn btn-primary btn-block">Lưu mật khẩu</button>
+      <div class="login-msg" id="reset-msg"></div>
+    </form>
+  </section>
+
+  <!-- ============ CHƯA CẤU HÌNH ============ -->
+  <section id="setup" class="login" hidden>
+    <div class="login-box">
+      <div class="login-logo">YOUR<span>BRAND</span></div>
+      <p class="login-sub">Chưa kết nối Supabase</p>
+      <p class="muted">Mở file <code>js/pod-config.js</code> và điền <b>url</b> + <b>anonKey</b> của project Supabase.</p>
+    </div>
+  </section>
+
+  <!-- ============ GIAO DIỆN QUẢN TRỊ ============ -->
+  <div id="app" class="app" hidden>
+    <header class="topbar">
+      <button class="topbar-burger" id="burger" aria-label="Menu"><i class="fa fa-bars"></i></button>
+      <a class="topbar-site" href="../index.html" target="_blank"><i class="fa fa-home"></i> <span>YOUR BRAND</span></a>
+      <a class="topbar-new" href="#/products/new"><i class="fa fa-plus"></i> <span>Mới</span></a>
+      <div class="topbar-right">
+        <span class="topbar-user"><i class="fa fa-user-circle"></i> <span id="user-email"></span></span>
+        <button class="topbar-logout" id="logout"><i class="fa fa-sign-out"></i> <span>Đăng xuất</span></button>
+      </div>
+    </header>
+
+    <nav class="sidebar" id="sidebar">
+      <a href="#/" data-nav="dashboard"><i class="fa fa-tachometer"></i> Bảng tin</a>
+      <div class="nav-group">
+        <a href="#/products" data-nav="products"><i class="fa fa-shopping-bag"></i> Sản phẩm</a>
+        <div class="nav-sub">
+          <a href="#/products" data-nav="products-all">Tất cả sản phẩm</a>
+          <a href="#/products/new" data-nav="products-new">Thêm sản phẩm</a>
+          <a href="#/categories" data-nav="categories">Danh mục</a>
+        </div>
+      </div>
+      <a href="../index.html" target="_blank"><i class="fa fa-external-link"></i> Xem website</a>
+    </nav>
+
+    <main class="main" id="view"></main>
+  </div>
+
+  <div class="toasts" id="toasts"></div>
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box">
+      <h3 id="modal-title"></h3>
+      <p id="modal-text"></p>
+      <div class="modal-actions">
+        <button class="btn" id="modal-cancel">Huỷ</button>
+        <button class="btn btn-danger" id="modal-ok">Xoá</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/pod-config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="admin.js"></script>
 </body>
 </html>

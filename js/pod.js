@@ -2,8 +2,8 @@
    Sản phẩm & danh mục đọc từ data/products.json và data/categories.json
    (sửa qua trang quản trị /admin/). */
 (function ($) {
-  // ===== CẤU HÌNH: đổi link Messenger của bạn ở đây =====
-  window.POD_MESSENGER = 'https://m.me/TEN_PAGE_CUA_BAN';
+  // Cấu hình (Messenger, Supabase) nằm ở js/pod-config.js
+  window.POD_MESSENGER = window.POD_MESSENGER || 'https://m.me/TEN_PAGE_CUA_BAN';
 
   /* ================= ĐA NGÔN NGỮ (EN mặc định / VI) ================= */
   var DICT = {
@@ -62,16 +62,31 @@
   function bindMessenger() { $('.js-messenger').attr({ href: window.POD_MESSENGER, target: '_blank', rel: 'noopener' }); }
 
   var DATA = null;
-  function loadData() {
-    if (DATA) return DATA;
-    DATA = $.when(
+  function fromJson() {
+    return $.when(
       $.ajax({ url: 'data/products.json', dataType: 'json', cache: false }),
       $.ajax({ url: 'data/categories.json', dataType: 'json', cache: false })
     ).then(function (p, c) {
-      var products = ((p[0] && p[0].products) || []).filter(function (x) { return x && x.published !== false; });
-      var cats = (c[0] && c[0].categories) || [];
-      return { products: products, categories: cats };
+      return { products: (p[0] && p[0].products) || [], categories: (c[0] && c[0].categories) || [] };
     });
+  }
+  function fromSupabase(cfg) {
+    var h = { apikey: cfg.anonKey, Authorization: 'Bearer ' + cfg.anonKey };
+    var base = cfg.url.replace(/\/+$/, '') + '/rest/v1/';
+    return $.when(
+      $.ajax({ url: base + 'products?select=*&published=eq.true&order=sort.asc,created_at.desc', headers: h, dataType: 'json' }),
+      $.ajax({ url: base + 'categories?select=*&order=sort.asc,name.asc', headers: h, dataType: 'json' })
+    ).then(function (p, c) { return { products: p[0] || [], categories: c[0] || [] }; });
+  }
+  function loadData() {
+    if (DATA) return DATA;
+    var cfg = window.POD_SUPABASE || {};
+    var src = (cfg.url && cfg.anonKey) ? fromSupabase(cfg) : fromJson();
+    DATA = src.then(null, function () { return fromJson(); }) // lỗi mạng -> dùng dữ liệu dự phòng
+      .then(function (d) {
+        d.products = d.products.filter(function (x) { return x && x.published !== false; });
+        return d;
+      });
     return DATA;
   }
 
