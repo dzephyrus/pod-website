@@ -1,0 +1,158 @@
+/* ============================================================
+   POD custom styles — nạp SAU style.css trên mọi trang.
+   Phần giỏ hàng chỉ bị ẨN bằng CSS, code gốc vẫn còn nguyên.
+   Muốn bật lại giỏ hàng: xoá class "pod-no-cart" ở thẻ <body>.
+   ============================================================ */
+:root{
+  --brand-50:#eef2fb; --brand-100:#dbe3f5; --brand-400:#7d93c8;
+  --brand-500:#3d5a9e; --brand-600:#334d89; --brand-700:#2a3f70; --brand-900:#1c2c50;
+  --slate-500:#64748b; --slate-600:#475569;
+}
+
+/* ---------- 1. ẨN GIỎ HÀNG (có thể bật lại) ---------- */
+body.pod-no-cart .header__nav__option a:not(.search-switch),
+body.pod-no-cart .header__nav__option .price,
+body.pod-no-cart .offcanvas__nav__option a:not(.search-switch),
+body.pod-no-cart .offcanvas__nav__option .price,
+body.pod-no-cart .product__item__text .add-cart,
+body.pod-no-cart .product__item__pic .product__hover,
+body.pod-no-cart .product__details__cart__option,
+body.pod-no-cart .product__details__btns__option,
+body.pod-no-cart .pod-cart-only{display:none!important}
+
+/* ---------- 2. HOVER SẢN PHẨM: đổi màu tên, không hiện Add to cart ---------- */
+.product__item{cursor:pointer}
+.product__item:hover .product__item__text h6{opacity:1!important}
+.product__item__text h6,.product__item__text h6 a{transition:color .2s}
+.product__item__text h6 a{color:inherit;position:static!important;opacity:1!important;visibility:visible!important;font-size:inherit;font-weight:inherit}
+.product__item:hover .product__item__text h6,
+.product__item:hover .product__item__text h6 a{color:var(--brand-500)}
+.product__item__pic{transition:transform .3s}
+.product__item:hover .product__item__pic{transform:translateY(-4px)}
+
+/* ---------- 3. NÚT MESSENGER ---------- */
+.pod-btn{display:inline-flex;align-items:center;gap:8px;border-radius:8px;padding:10px 22px;font-weight:600;font-size:15px;border:1px solid var(--brand-500);transition:.2s}
+.pod-btn--primary{background:var(--brand-500);color:#fff}
+.pod-btn--primary:hover{background:var(--brand-700);border-color:var(--brand-700);color:#fff}
+.pod-btn--outline{background:#fff;color:var(--brand-700)}
+.pod-btn--outline:hover{background:var(--brand-50);color:var(--brand-700)}
+.pod-chat-float{position:fixed;right:22px;bottom:22px;z-index:99;width:54px;height:54px;border-radius:50%;background:var(--brand-500);color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 6px 20px rgba(28,44,80,.3)}
+.pod-chat-float:hover{color:#fff;background:var(--brand-700)}
+
+/* ============================================================
+   TRANG CHỦ kiểu Lenful (chỉ áp dụng khi body có .pod-home)
+   ============================================================ */
+.pod-home{font-family:'Geist','Nunito Sans',sans-serif;color:var(--brand-900)}
+.pod-home h1,.pod-home h2,.pod-home h3,.pod-home h4,.pod-home h5,.pod-home h6{color:var(--brand-900)}
+.pod-container{max-width:1200px;margin:0 auto;padding:0 16px}
+.pod-section{padding:90px 0}
+.pod-heading{font-family:'Archivo',sans-serif;font-stretch:80%;font-weight:800;text-transform:uppercase;font-size:clamp(26px,3.4vw,40px);letter-spacing:.5px;line-height:1.1;margin:0}
+.pod-sub{color:var(--slate-500);font-size:16px;max-width:640px;margin:16px auto 0;line-height:1.6}
+.text-center .pod-sub{margin-left:auto;margin-right:auto}
+
+/* header */
+.pod-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--brand-100)}
+.pod-header .pod-container{display:flex;align-items:center;height:68px;gap:36px}
+.pod-logo{font-family:'Archivo',sans-serif;font-weight:900;font-size:24px;letter-spacing:1px;color:var(--brand-900)!important;text-transform:uppercase}
+.pod-logo span{color:var(--brand-500)}
+.pod-nav{display:flex;gap:28px;margin:0;padding:0;list-style:none;flex:1}
+.pod-nav a{color:var(--brand-900);font-size:14px;font-weight:500}
+.pod-nav a:hover,.pod-nav a.active{color:var(--brand-500)}
+.pod-header__actions{display:flex;gap:10px;align-items:center}
+.pod-header__actions .pod-btn{padding:7px 16px;font-size:14px}
+.pod-burger{display:none;background:none;border:0;font-size:22px;color:var(--brand-900)}
+
+/* hero */
+.pod-hero{text-align:center;padding:70px 0 0;overflow:hidden;background:linear-gradient(180deg,#fff 0%,#fff 55%,var(--brand-50) 100%)}
+.pod-hero h1{font-family:'Archivo',sans-serif;font-stretch:76%;font-weight:900;text-transform:uppercase;font-size:clamp(30px,6vw,72px);line-height:1.02;margin:0}
+.pod-badge{display:inline-block;margin-top:18px;background:var(--brand-50);color:var(--brand-700);border-radius:999px;padding:4px 14px;font-family:ui-monospace,monospace;font-size:12px;font-weight:600}
+.pod-hero__lead{margin-top:14px;font-weight:700;font-size:18px}
+.pod-hero__desc{max-width:600px;margin:8px auto 0;color:var(--brand-900);font-weight:500;line-height:1.6}
+.pod-hero__cta{margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.pod-hero__showcase{margin:56px auto 0;max-width:1100px;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;padding:0 16px;transform:perspective(1200px) rotateX(18deg);transform-origin:top center}
+.pod-hero__showcase div{aspect-ratio:3/4;border-radius:14px;background-size:cover;background-position:center;box-shadow:0 18px 40px rgba(28,44,80,.15)}
+.pod-hero__showcase div:nth-child(odd){margin-top:30px}
+
+/* marquee */
+.pod-marquee{padding:34px 0;border-bottom:1px solid var(--brand-100);overflow:hidden}
+.pod-marquee p{text-align:center;font-size:12px;font-weight:600;letter-spacing:2px;color:var(--slate-500);text-transform:uppercase;margin-bottom:18px}
+.pod-marquee__track{display:flex;gap:56px;width:max-content;animation:pod-scroll 30s linear infinite}
+.pod-marquee__track span{display:flex;align-items:center;gap:10px;color:var(--brand-400);font-size:18px;font-weight:600;white-space:nowrap}
+.pod-marquee__track span i{font-size:26px}
+@keyframes pod-scroll{to{transform:translateX(-50%)}}
+
+/* cards */
+.pod-grid{display:grid;gap:24px;margin-top:48px}
+.pod-grid--3{grid-template-columns:repeat(3,1fr)}
+.pod-grid--4{grid-template-columns:repeat(4,1fr)}
+.pod-card{border:1px solid var(--brand-100);border-radius:14px;background:#fff;padding:32px 26px;transition:.2s}
+.pod-card:hover{box-shadow:0 10px 30px rgba(28,44,80,.08);transform:translateY(-3px)}
+.pod-card--center{text-align:center}
+.pod-card__icon{width:56px;height:56px;border-radius:14px;background:var(--brand-50);color:var(--brand-500);display:inline-flex;align-items:center;justify-content:center;font-size:24px}
+.pod-card--center .pod-card__icon{width:96px;height:96px;font-size:40px;border-radius:24px}
+.pod-card h3{font-size:20px;font-weight:700;margin:20px 0 10px;color:var(--brand-700)}
+.pod-card p{font-size:14px;color:var(--slate-500);line-height:1.7;margin:0}
+
+/* steps */
+.pod-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px;counter-reset:s}
+.pod-step{position:relative;text-align:center;padding:0 10px}
+.pod-step__num{width:64px;height:64px;margin:0 auto;border-radius:50%;background:var(--brand-500);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Archivo',sans-serif;font-weight:800;font-size:24px;box-shadow:0 0 0 8px var(--brand-50)}
+.pod-step:not(:last-child):after{content:'';position:absolute;top:32px;left:calc(50% + 44px);right:calc(-50% + 44px);border-top:2px dashed var(--brand-100)}
+.pod-step h4{font-size:17px;font-weight:700;margin:22px 0 8px}
+.pod-step p{font-size:14px;color:var(--slate-500);line-height:1.6}
+
+/* products block on home */
+.pod-home .product{padding:90px 0;background:var(--brand-50)}
+.pod-home .filter__controls li{color:var(--slate-500)}
+.pod-home .filter__controls li.active,.pod-home .filter__controls li:hover{color:var(--brand-900)}
+.pod-home .filter__controls li:after{background:var(--brand-500)}
+.pod-home .product__item__pic{border-radius:12px;overflow:hidden}
+.pod-home .product__item__text h5{color:var(--brand-900)}
+
+/* about */
+.pod-about__head{max-width:760px}
+.pod-about__head p{color:var(--slate-600);line-height:1.8;margin-top:16px}
+
+/* FAQ */
+.pod-faq{max-width:800px;margin:40px auto 0}
+.pod-faq details{border-bottom:1px solid var(--brand-100)}
+.pod-faq summary{list-style:none;cursor:pointer;padding:20px 0;font-weight:600;display:flex;justify-content:space-between;gap:16px}
+.pod-faq summary::-webkit-details-marker{display:none}
+.pod-faq summary:after{content:'+';font-size:22px;line-height:1;color:var(--brand-500);transition:transform .2s}
+.pod-faq details[open] summary:after{transform:rotate(45deg)}
+.pod-faq details p{color:var(--slate-600);padding-bottom:20px;margin:0;line-height:1.7}
+
+/* CTA */
+.pod-cta{padding:70px 0;background:linear-gradient(135deg,var(--brand-50),#fff)}
+.pod-cta__box{max-width:1000px;margin:0 auto;background:#fff;border-radius:18px;padding:44px 48px;display:flex;align-items:center;gap:30px;box-shadow:0 10px 40px rgba(28,44,80,.08)}
+.pod-cta__box > div{flex:1}
+.pod-cta__box p{color:var(--slate-600);margin:12px 0 0}
+
+/* footer */
+.pod-footer{background:#f8fafc;padding:64px 0 28px;border-top:1px solid var(--brand-100)}
+.pod-footer__grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:40px}
+.pod-footer h6{font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:1px;margin-bottom:16px}
+.pod-footer ul{list-style:none;padding:0;margin:0}
+.pod-footer li{margin-bottom:10px;font-size:14px;color:var(--slate-600)}
+.pod-footer a{color:var(--slate-600)}
+.pod-footer a:hover{color:var(--brand-500)}
+.pod-footer__about p{color:var(--slate-600);font-size:14px;line-height:1.7;margin-top:14px}
+.pod-footer__copy{text-align:center;font-size:13px;color:var(--slate-500);margin-top:44px;padding-top:24px;border-top:1px solid var(--brand-100)}
+
+/* responsive */
+@media (max-width:991px){
+  .pod-nav,.pod-header__actions .pod-btn--outline{display:none}
+  .pod-burger{display:block;margin-left:auto}
+  .pod-header .pod-container{gap:12px}
+  .pod-nav.open{display:flex;flex-direction:column;position:absolute;top:68px;left:0;right:0;background:#fff;padding:20px;border-bottom:1px solid var(--brand-100)}
+  .pod-grid--3,.pod-grid--4,.pod-steps{grid-template-columns:1fr 1fr}
+  .pod-step:after{display:none}
+  .pod-footer__grid{grid-template-columns:1fr 1fr}
+  .pod-hero__showcase{grid-template-columns:repeat(3,1fr)}
+  .pod-hero__showcase div:nth-child(n+4){display:none}
+}
+@media (max-width:575px){
+  .pod-grid--3,.pod-grid--4,.pod-steps,.pod-footer__grid{grid-template-columns:1fr}
+  .pod-cta__box{flex-direction:column;text-align:center;padding:32px 22px}
+  .pod-section{padding:64px 0}
+}

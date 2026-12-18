@@ -1,17 +1,15 @@
 <!DOCTYPE html>
-<html lang="zxx">
+<html lang="vi">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="description" content="Male_Fashion Template">
-    <meta name="keywords" content="Male_Fashion, unica, creative, html">
+    <meta name="description" content="In theo yêu cầu (POD) - áo thun, hoodie, cốc, cờ, poster">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Male-Fashion | Template</title>
+    <title>TÊN THƯƠNG HIỆU | In theo yêu cầu</title>
 
     <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800;900&display=swap"
-    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,600..900&family=Geist:wght@400;500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Css Styles -->
     <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
@@ -22,213 +20,104 @@
     <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css">
     <link rel="stylesheet" href="css/slicknav.min.css" type="text/css">
     <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link rel="stylesheet" href="css/pod.css" type="text/css">
 </head>
 
-<body>
-    <!-- Page Preloder -->
-    <div id="preloder">
-        <div class="loader"></div>
-    </div>
+<body class="pod-home pod-no-cart">
+    <div id="preloder"><div class="loader"></div></div>
 
-    <!-- Offcanvas Menu Begin -->
-    <div class="offcanvas-menu-overlay"></div>
-    <div class="offcanvas-menu-wrapper">
-        <div class="offcanvas__option">
-            <div class="offcanvas__links">
-                <a href="#">Sign in</a>
-                <a href="#">FAQs</a>
+    <!-- Header -->
+    <header class="pod-header">
+        <div class="pod-container">
+            <a href="./index.html" class="pod-logo">TÊN<span>BRAND</span></a>
+            <ul class="pod-nav">
+                <li><a href="#quy-trinh">Quy trình</a></li>
+                <li><a href="./shop.html">Tất cả sản phẩm</a></li>
+                <li><a href="./blog.html">Blog</a></li>
+                <li><a href="./contact.html">Liên hệ</a></li>
+                <li><a href="#faq">Hỏi đáp</a></li>
+            </ul>
+            <div class="pod-header__actions">
+                <a href="./shop.html" class="pod-btn pod-btn--outline">Xem sản phẩm</a>
+                <a href="#" class="pod-btn pod-btn--primary js-messenger"><i class="fa fa-commenting"></i> Nhắn tin</a>
             </div>
-            <div class="offcanvas__top__hover">
-                <span>Usd <i class="arrow_carrot-down"></i></span>
-                <ul>
-                    <li>USD</li>
-                    <li>EUR</li>
-                    <li>USD</li>
-                </ul>
-            </div>
-        </div>
-        <div class="offcanvas__nav__option">
-            <a href="#" class="search-switch"><img src="img/icon/search.png" alt=""></a>
-            <a href="#"><img src="img/icon/heart.png" alt=""></a>
-            <a href="#"><img src="img/icon/cart.png" alt=""> <span>0</span></a>
-            <div class="price">$0.00</div>
-        </div>
-        <div id="mobile-menu-wrap"></div>
-        <div class="offcanvas__text">
-            <p>Free shipping, 30-day return or refund guarantee.</p>
-        </div>
-    </div>
-    <!-- Offcanvas Menu End -->
-
-    <!-- Header Section Begin -->
-    <header class="header">
-        <div class="header__top">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-6 col-md-7">
-                        <div class="header__top__left">
-                            <p>Free shipping, 30-day return or refund guarantee.</p>
-                        </div>
-                    </div>
-                    <div class="col-lg-6 col-md-5">
-                        <div class="header__top__right">
-                            <div class="header__top__links">
-                                <a href="#">Sign in</a>
-                                <a href="#">FAQs</a>
-                            </div>
-                            <div class="header__top__hover">
-                                <span>Usd <i class="arrow_carrot-down"></i></span>
-                                <ul>
-                                    <li>USD</li>
-                                    <li>EUR</li>
-                                    <li>USD</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-3 col-md-3">
-                    <div class="header__logo">
-                        <a href="./index.html"><img src="img/logo.png" alt=""></a>
-                    </div>
-                </div>
-                <div class="col-lg-6 col-md-6">
-                    <nav class="header__menu mobile-menu">
-                        <ul>
-                            <li class="active"><a href="./index.html">Home</a></li>
-                            <li><a href="./shop.html">Shop</a></li>
-                            <li><a href="#">Pages</a>
-                                <ul class="dropdown">
-                                    <li><a href="./about.html">About Us</a></li>
-                                    <li><a href="./shop-details.html">Shop Details</a></li>
-                                    <li><a href="./shopping-cart.html">Shopping Cart</a></li>
-                                    <li><a href="./checkout.html">Check Out</a></li>
-                                    <li><a href="./blog-details.html">Blog Details</a></li>
-                                </ul>
-                            </li>
-                            <li><a href="./blog.html">Blog</a></li>
-                            <li><a href="./contact.html">Contacts</a></li>
-                        </ul>
-                    </nav>
-                </div>
-                <div class="col-lg-3 col-md-3">
-                    <div class="header__nav__option">
-                        <a href="#" class="search-switch"><img src="img/icon/search.png" alt=""></a>
-                        <a href="#"><img src="img/icon/heart.png" alt=""></a>
-                        <a href="#"><img src="img/icon/cart.png" alt=""> <span>0</span></a>
-                        <div class="price">$0.00</div>
-                    </div>
-                </div>
-            </div>
-            <div class="canvas__open"><i class="fa fa-bars"></i></div>
+            <button class="pod-burger" aria-label="Menu"><i class="fa fa-bars"></i></button>
         </div>
     </header>
-    <!-- Header Section End -->
 
-    <!-- Hero Section Begin -->
-    <section class="hero">
-        <div class="hero__slider owl-carousel">
-            <div class="hero__items set-bg" data-setbg="img/hero/hero-1.jpg">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-xl-5 col-lg-7 col-md-8">
-                            <div class="hero__text">
-                                <h6>Summer Collection</h6>
-                                <h2>Fall - Winter Collections 2030</h2>
-                                <p>A specialist label creating luxury essentials. Ethically crafted with an unwavering
-                                commitment to exceptional quality.</p>
-                                <a href="#" class="primary-btn">Shop now <span class="arrow_right"></span></a>
-                                <div class="hero__social">
-                                    <a href="#"><i class="fa fa-facebook"></i></a>
-                                    <a href="#"><i class="fa fa-twitter"></i></a>
-                                    <a href="#"><i class="fa fa-pinterest"></i></a>
-                                    <a href="#"><i class="fa fa-instagram"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+    <!-- Hero -->
+    <section class="pod-hero">
+        <div class="pod-container">
+            <h1>In theo yêu cầu<br>Sản phẩm mang dấu ấn của bạn</h1>
+            <span class="pod-badge">Không cần đặt số lượng lớn</span>
+            <p class="pod-hero__lead">Áo thun, hoodie, cốc, cờ, poster… in theo thiết kế riêng</p>
+            <p class="pod-hero__desc">Bạn chọn mẫu hoặc gửi thiết kế, chúng tôi lo phần in ấn tại xưởng và giao tận tay. Xem sản phẩm, nhắn tin để được báo giá — đơn giản vậy thôi.</p>
+            <div class="pod-hero__cta">
+                <a href="./shop.html" class="pod-btn pod-btn--outline">Xem sản phẩm</a>
+                <a href="#" class="pod-btn pod-btn--primary js-messenger"><i class="fa fa-commenting"></i> Nhắn tin đặt hàng</a>
             </div>
-            <div class="hero__items set-bg" data-setbg="img/hero/hero-2.jpg">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-xl-5 col-lg-7 col-md-8">
-                            <div class="hero__text">
-                                <h6>Summer Collection</h6>
-                                <h2>Fall - Winter Collections 2030</h2>
-                                <p>A specialist label creating luxury essentials. Ethically crafted with an unwavering
-                                commitment to exceptional quality.</p>
-                                <a href="#" class="primary-btn">Shop now <span class="arrow_right"></span></a>
-                                <div class="hero__social">
-                                    <a href="#"><i class="fa fa-facebook"></i></a>
-                                    <a href="#"><i class="fa fa-twitter"></i></a>
-                                    <a href="#"><i class="fa fa-pinterest"></i></a>
-                                    <a href="#"><i class="fa fa-instagram"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+        </div>
+        <div class="pod-hero__showcase"><div style="background-image:url(img/product/product-2.jpg)"></div><div style="background-image:url(img/product/product-3.jpg)"></div><div style="background-image:url(img/product/product-5.jpg)"></div><div style="background-image:url(img/product/product-6.jpg)"></div><div style="background-image:url(img/product/product-8.jpg)"></div></div>
+    </section>
+
+    <!-- Marquee danh mục -->
+    <section class="pod-marquee">
+        <p>Các dòng sản phẩm chúng tôi in</p>
+        <div class="pod-marquee__track"><span><i class="fa fa-shirtsinbulk"></i>Áo thun</span><span><i class="fa fa-user-secret"></i>Hoodie</span><span><i class="fa fa-coffee"></i>Cốc in</span><span><i class="fa fa-flag"></i>Cờ</span><span><i class="fa fa-picture-o"></i>Poster</span><span><i class="fa fa-shopping-bag"></i>Túi tote</span><span><i class="fa fa-mobile"></i>Ốp điện thoại</span><span><i class="fa fa-bed"></i>Gối & chăn</span><span><i class="fa fa-shirtsinbulk"></i>Áo thun</span><span><i class="fa fa-user-secret"></i>Hoodie</span><span><i class="fa fa-coffee"></i>Cốc in</span><span><i class="fa fa-flag"></i>Cờ</span><span><i class="fa fa-picture-o"></i>Poster</span><span><i class="fa fa-shopping-bag"></i>Túi tote</span><span><i class="fa fa-mobile"></i>Ốp điện thoại</span><span><i class="fa fa-bed"></i>Gối & chăn</span></div>
+    </section>
+
+    <!-- Giải pháp -->
+    <section class="pod-section">
+        <div class="pod-container text-center">
+            <h2 class="pod-heading">Vì sao chọn chúng tôi</h2>
+            <p class="pod-sub">Bạn gửi ý tưởng, chúng tôi sản xuất và giao hàng. Không cần tồn kho, không số lượng tối thiểu.</p>
+            <div class="pod-grid pod-grid--3">
+                <div class="pod-card pod-card--center">
+                    <span class="pod-card__icon"><i class="fa fa-magic"></i></span>
+                    <h3>Dễ dàng &amp; tiện lợi</h3>
+                    <p>Chọn mẫu có sẵn hoặc gửi thiết kế của bạn. Chưa có thiết kế? Đội ngũ của chúng tôi có thể hỗ trợ lên mẫu.</p>
+                </div>
+                <div class="pod-card pod-card--center">
+                    <span class="pod-card__icon"><i class="fa fa-th-large"></i></span>
+                    <h3>Đa dạng sản phẩm</h3>
+                    <p>Từ áo thun, hoodie đến cốc, cờ, poster, túi tote — nhiều chất liệu, màu sắc và kích cỡ để lựa chọn.</p>
+                </div>
+                <div class="pod-card pod-card--center">
+                    <span class="pod-card__icon"><i class="fa fa-truck"></i></span>
+                    <h3>Sản xuất nhanh</h3>
+                    <p>In tại xưởng đối tác uy tín, kiểm tra chất lượng trước khi gửi và giao hàng toàn quốc.</p>
                 </div>
             </div>
         </div>
     </section>
-    <!-- Hero Section End -->
 
-    <!-- Banner Section Begin -->
-    <section class="banner spad">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-7 offset-lg-4">
-                    <div class="banner__item">
-                        <div class="banner__item__pic">
-                            <img src="img/banner/banner-1.jpg" alt="">
-                        </div>
-                        <div class="banner__item__text">
-                            <h2>Clothing Collections 2030</h2>
-                            <a href="#">Shop now</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-5">
-                    <div class="banner__item banner__item--middle">
-                        <div class="banner__item__pic">
-                            <img src="img/banner/banner-2.jpg" alt="">
-                        </div>
-                        <div class="banner__item__text">
-                            <h2>Accessories</h2>
-                            <a href="#">Shop now</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-7">
-                    <div class="banner__item banner__item--last">
-                        <div class="banner__item__pic">
-                            <img src="img/banner/banner-3.jpg" alt="">
-                        </div>
-                        <div class="banner__item__text">
-                            <h2>Shoes Spring 2030</h2>
-                            <a href="#">Shop now</a>
-                        </div>
-                    </div>
-                </div>
+    <!-- Quy trình -->
+    <section class="pod-section" id="quy-trinh" style="padding-top:0">
+        <div class="pod-container text-center">
+            <h2 class="pod-heading">Đặt hàng chỉ với 4 bước</h2>
+            <p class="pod-sub">Không cần tạo tài khoản, không thanh toán online. Mọi thứ trao đổi trực tiếp qua tin nhắn.</p>
+            <div class="pod-steps">
+                <div class="pod-step"><div class="pod-step__num">1</div><h4>Chọn sản phẩm</h4><p>Xem danh mục và chọn mẫu bạn thích.</p></div>
+                <div class="pod-step"><div class="pod-step__num">2</div><h4>Nhắn tin</h4><p>Gửi tên sản phẩm và yêu cầu qua Messenger.</p></div>
+                <div class="pod-step"><div class="pod-step__num">3</div><h4>Duyệt mẫu</h4><p>Nhận mockup và báo giá, chỉnh sửa đến khi ưng ý.</p></div>
+                <div class="pod-step"><div class="pod-step__num">4</div><h4>Nhận hàng</h4><p>Xưởng in và giao hàng tận nơi cho bạn.</p></div>
             </div>
         </div>
     </section>
-    <!-- Banner Section End -->
 
-    <!-- Product Section Begin -->
+    <!-- Product Section (giữ từ template) -->
     <section class="product spad">
         <div class="container">
             <div class="row">
+                <div class="col-lg-12 text-center" style="margin-bottom:10px">
+                    <h2 class="pod-heading">Sản phẩm nổi bật</h2>
+                    <p class="pod-sub">Chọn mẫu bạn thích rồi nhắn tin cho chúng tôi để được báo giá và tư vấn.</p>
+                </div>
                 <div class="col-lg-12">
                     <ul class="filter__controls">
-                        <li class="active" data-filter="*">Best Sellers</li>
-                        <li data-filter=".new-arrivals">New Arrivals</li>
-                        <li data-filter=".hot-sales">Hot Sales</li>
+                        <li class="active" data-filter="*">Bán chạy</li>
+                        <li data-filter=".new-arrivals">Mới về</li>
+                        <li data-filter=".hot-sales">Nổi bật</li>
                     </ul>
                 </div>
             </div>
@@ -513,205 +402,91 @@
     </section>
     <!-- Product Section End -->
 
-    <!-- Categories Section Begin -->
-    <section class="categories spad">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-3">
-                    <div class="categories__text">
-                        <h2>Clothings Hot <br /> <span>Shoe Collection</span> <br /> Accessories</h2>
-                    </div>
-                </div>
-                <div class="col-lg-4">
-                    <div class="categories__hot__deal">
-                        <img src="img/product-sale.png" alt="">
-                        <div class="hot__deal__sticker">
-                            <span>Sale Of</span>
-                            <h5>$29.99</h5>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 offset-lg-1">
-                    <div class="categories__deal__countdown">
-                        <span>Deal Of The Week</span>
-                        <h2>Multi-pocket Chest Bag Black</h2>
-                        <div class="categories__deal__countdown__timer" id="countdown">
-                            <div class="cd-item">
-                                <span>3</span>
-                                <p>Days</p>
-                            </div>
-                            <div class="cd-item">
-                                <span>1</span>
-                                <p>Hours</p>
-                            </div>
-                            <div class="cd-item">
-                                <span>50</span>
-                                <p>Minutes</p>
-                            </div>
-                            <div class="cd-item">
-                                <span>18</span>
-                                <p>Seconds</p>
-                            </div>
-                        </div>
-                        <a href="#" class="primary-btn">Shop now</a>
-                    </div>
-                </div>
+    <!-- Về chúng tôi -->
+    <section class="pod-section">
+        <div class="pod-container">
+            <div class="pod-about__head">
+                <h2 class="pod-heading">Về chúng tôi</h2>
+                <p>TÊN THƯƠNG HIỆU là đơn vị trung gian kết nối bạn với các xưởng in POD uy tín. Chúng tôi giới thiệu sản phẩm, tư vấn mẫu và theo dõi đơn hàng để bạn nhận được sản phẩm đúng ý nhất.</p>
+            </div>
+            <div class="pod-grid pod-grid--4">
+                <div class="pod-card"><span class="pod-card__icon"><i class="fa fa-bullseye"></i></span><h3>Sứ mệnh</h3><p>Giúp mọi người dễ dàng sở hữu sản phẩm in theo thiết kế riêng.</p></div>
+                <div class="pod-card"><span class="pod-card__icon"><i class="fa fa-eye"></i></span><h3>Tầm nhìn</h3><p>Trở thành cầu nối POD đáng tin cậy cho cá nhân và doanh nghiệp.</p></div>
+                <div class="pod-card"><span class="pod-card__icon"><i class="fa fa-check-circle"></i></span><h3>Chất lượng</h3><p>Mỗi đơn hàng đều được kiểm tra mẫu trước khi đưa vào sản xuất.</p></div>
+                <div class="pod-card"><span class="pod-card__icon"><i class="fa fa-comments"></i></span><h3>Hỗ trợ</h3><p>Tư vấn nhanh qua Messenger, theo sát đơn hàng đến khi bạn nhận.</p></div>
             </div>
         </div>
     </section>
-    <!-- Categories Section End -->
 
-    <!-- Instagram Section Begin -->
-    <section class="instagram spad">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8">
-                    <div class="instagram__pic">
-                        <div class="instagram__pic__item set-bg" data-setbg="img/instagram/instagram-1.jpg"></div>
-                        <div class="instagram__pic__item set-bg" data-setbg="img/instagram/instagram-2.jpg"></div>
-                        <div class="instagram__pic__item set-bg" data-setbg="img/instagram/instagram-3.jpg"></div>
-                        <div class="instagram__pic__item set-bg" data-setbg="img/instagram/instagram-4.jpg"></div>
-                        <div class="instagram__pic__item set-bg" data-setbg="img/instagram/instagram-5.jpg"></div>
-                        <div class="instagram__pic__item set-bg" data-setbg="img/instagram/instagram-6.jpg"></div>
-                    </div>
-                </div>
-                <div class="col-lg-4">
-                    <div class="instagram__text">
-                        <h2>Instagram</h2>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                        labore et dolore magna aliqua.</p>
-                        <h3>#Male_Fashion</h3>
-                    </div>
-                </div>
+    <!-- FAQ -->
+    <section class="pod-section" id="faq" style="padding-top:0">
+        <div class="pod-container text-center">
+            <h2 class="pod-heading">Câu hỏi thường gặp</h2>
+            <p class="pod-sub">Giải đáp nhanh về đặt hàng, thời gian sản xuất và giao hàng.</p>
+        </div>
+        <div class="pod-container">
+            <div class="pod-faq">
+                <details><summary>Tôi đặt hàng như thế nào?</summary><p>Chọn sản phẩm trên trang, sau đó bấm "Nhắn tin" để gửi tên sản phẩm và yêu cầu của bạn qua Messenger. Chúng tôi sẽ phản hồi báo giá và mockup.</p></details>
+                <details><summary>Có cần đặt số lượng tối thiểu không?</summary><p>Không. Bạn có thể đặt từ 1 sản phẩm.</p></details>
+                <details><summary>Bao lâu thì tôi nhận được hàng?</summary><p>Thường 3–5 ngày sản xuất, cộng thời gian vận chuyển tuỳ khu vực.</p></details>
+                <details><summary>Tôi có thể gửi thiết kế riêng không?</summary><p>Có. Gửi file thiết kế (PNG/PSD/AI) qua tin nhắn, hoặc mô tả ý tưởng để chúng tôi hỗ trợ lên mẫu.</p></details>
+                <details><summary>Thanh toán thế nào?</summary><p>Trang web chỉ để xem sản phẩm. Hình thức thanh toán sẽ được trao đổi trực tiếp khi chốt đơn qua tin nhắn.</p></details>
             </div>
         </div>
     </section>
-    <!-- Instagram Section End -->
 
-    <!-- Latest Blog Section Begin -->
-    <section class="latest spad">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="section-title">
-                        <span>Latest News</span>
-                        <h2>Fashion New Trends</h2>
-                    </div>
-                </div>
+    <!-- CTA -->
+    <section class="pod-cta">
+        <div class="pod-cta__box">
+            <div>
+                <h2 class="pod-heading">Sẵn sàng tạo sản phẩm của bạn?</h2>
+                <p>Nhắn tin ngay để được tư vấn mẫu và báo giá miễn phí.</p>
             </div>
-            <div class="row">
-                <div class="col-lg-4 col-md-6 col-sm-6">
-                    <div class="blog__item">
-                        <div class="blog__item__pic set-bg" data-setbg="img/blog/blog-1.jpg"></div>
-                        <div class="blog__item__text">
-                            <span><img src="img/icon/calendar.png" alt=""> 16 February 2020</span>
-                            <h5>What Curling Irons Are The Best Ones</h5>
-                            <a href="#">Read More</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-sm-6">
-                    <div class="blog__item">
-                        <div class="blog__item__pic set-bg" data-setbg="img/blog/blog-2.jpg"></div>
-                        <div class="blog__item__text">
-                            <span><img src="img/icon/calendar.png" alt=""> 21 February 2020</span>
-                            <h5>Eternity Bands Do Last Forever</h5>
-                            <a href="#">Read More</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-sm-6">
-                    <div class="blog__item">
-                        <div class="blog__item__pic set-bg" data-setbg="img/blog/blog-3.jpg"></div>
-                        <div class="blog__item__text">
-                            <span><img src="img/icon/calendar.png" alt=""> 28 February 2020</span>
-                            <h5>The Health Benefits Of Sunglasses</h5>
-                            <a href="#">Read More</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <a href="#" class="pod-btn pod-btn--primary js-messenger">Nhắn tin ngay <i class="fa fa-arrow-right"></i></a>
         </div>
     </section>
-    <!-- Latest Blog Section End -->
 
-    <!-- Footer Section Begin -->
-    <footer class="footer">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-3 col-md-6 col-sm-6">
-                    <div class="footer__about">
-                        <div class="footer__logo">
-                            <a href="#"><img src="img/footer-logo.png" alt=""></a>
-                        </div>
-                        <p>The customer is at the heart of our unique business model, which includes design.</p>
-                        <a href="#"><img src="img/payment.png" alt=""></a>
-                    </div>
+    <!-- Footer -->
+    <footer class="pod-footer">
+        <div class="pod-container">
+            <div class="pod-footer__grid">
+                <div class="pod-footer__about">
+                    <a href="./index.html" class="pod-logo">TÊN<span>BRAND</span></a>
+                    <p>In theo yêu cầu — bạn chọn mẫu hoặc gửi thiết kế, chúng tôi lo phần in ấn và giao hàng.</p>
                 </div>
-                <div class="col-lg-2 offset-lg-1 col-md-3 col-sm-6">
-                    <div class="footer__widget">
-                        <h6>Shopping</h6>
-                        <ul>
-                            <li><a href="#">Clothing Store</a></li>
-                            <li><a href="#">Trending Shoes</a></li>
-                            <li><a href="#">Accessories</a></li>
-                            <li><a href="#">Sale</a></li>
-                        </ul>
-                    </div>
+                <div>
+                    <h6>Khám phá</h6>
+                    <ul>
+                        <li><a href="./shop.html">Tất cả sản phẩm</a></li>
+                        <li><a href="./blog.html">Blog</a></li>
+                        <li><a href="./about.html">Về chúng tôi</a></li>
+                    </ul>
                 </div>
-                <div class="col-lg-2 col-md-3 col-sm-6">
-                    <div class="footer__widget">
-                        <h6>Shopping</h6>
-                        <ul>
-                            <li><a href="#">Contact Us</a></li>
-                            <li><a href="#">Payment Methods</a></li>
-                            <li><a href="#">Delivary</a></li>
-                            <li><a href="#">Return & Exchanges</a></li>
-                        </ul>
-                    </div>
+                <div>
+                    <h6>Hỗ trợ</h6>
+                    <ul>
+                        <li><a href="#quy-trinh">Quy trình đặt hàng</a></li>
+                        <li><a href="#faq">Hỏi đáp</a></li>
+                        <li><a href="./contact.html">Liên hệ</a></li>
+                    </ul>
                 </div>
-                <div class="col-lg-3 offset-lg-1 col-md-6 col-sm-6">
-                    <div class="footer__widget">
-                        <h6>NewLetter</h6>
-                        <div class="footer__newslatter">
-                            <p>Be the first to know about new arrivals, look books, sales & promos!</p>
-                            <form action="#">
-                                <input type="text" placeholder="Your email">
-                                <button type="submit"><span class="icon_mail_alt"></span></button>
-                            </form>
-                        </div>
-                    </div>
+                <div>
+                    <h6>Liên hệ</h6>
+                    <ul>
+                        <li><i class="fa fa-commenting"></i> <a href="#" class="js-messenger">Messenger</a></li>
+                        <li><i class="fa fa-envelope"></i> email@cuaban.com</li>
+                        <li><i class="fa fa-phone"></i> 09xx xxx xxx</li>
+                    </ul>
                 </div>
             </div>
-            <div class="row">
-                <div class="col-lg-12 text-center">
-                    <div class="footer__copyright__text">
-                        <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-                        <p>Copyright ©
-                            <script>
-                                document.write(new Date().getFullYear());
-                            </script>2020
-                            All rights reserved | This template is made with <i class="fa fa-heart-o"
-                            aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
-                        </p>
-                        <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-                    </div>
-                </div>
+            <div class="pod-footer__copy">
+                <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                © <script>document.write(new Date().getFullYear());</script> TÊN THƯƠNG HIỆU. Template by <a href="https://colorlib.com" target="_blank">Colorlib</a>
             </div>
         </div>
     </footer>
-    <!-- Footer Section End -->
 
-    <!-- Search Begin -->
-    <div class="search-model">
-        <div class="h-100 d-flex align-items-center justify-content-center">
-            <div class="search-close-switch">+</div>
-            <form class="search-model-form">
-                <input type="text" id="search-input" placeholder="Search here.....">
-            </form>
-        </div>
-    </div>
-    <!-- Search End -->
+    <a href="#" class="pod-chat-float js-messenger" aria-label="Nhắn tin"><i class="fa fa-commenting"></i></a>
 
     <!-- Js Plugins -->
     <script src="js/jquery-3.3.1.min.js"></script>
@@ -724,6 +499,7 @@
     <script src="js/mixitup.min.js"></script>
     <script src="js/owl.carousel.min.js"></script>
     <script src="js/main.js"></script>
+    <script src="js/pod.js"></script>
 </body>
 
 </html>
