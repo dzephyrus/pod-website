@@ -50,18 +50,6 @@ body.pod-no-cart .pod-cart-only{display:none!important}
 .pod-sub{color:var(--slate-500);font-size:16px;max-width:640px;margin:16px auto 0;line-height:1.6}
 .text-center .pod-sub{margin-left:auto;margin-right:auto}
 
-/* header */
-.pod-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--brand-100)}
-.pod-header .pod-container{display:flex;align-items:center;height:68px;gap:36px}
-.pod-logo{font-family:'Archivo',sans-serif;font-weight:900;font-size:24px;letter-spacing:1px;color:var(--brand-900)!important;text-transform:uppercase}
-.pod-logo span{color:var(--brand-500)}
-.pod-nav{display:flex;gap:28px;margin:0;padding:0;list-style:none;flex:1}
-.pod-nav a{color:var(--brand-900);font-size:14px;font-weight:500}
-.pod-nav a:hover,.pod-nav a.active{color:var(--brand-500)}
-.pod-header__actions{display:flex;gap:10px;align-items:center}
-.pod-header__actions .pod-btn{padding:7px 16px;font-size:14px}
-.pod-burger{display:none;background:none;border:0;font-size:22px;color:var(--brand-900)}
-
 /* hero */
 .pod-hero{text-align:center;padding:70px 0 0;overflow:hidden;background:linear-gradient(180deg,#fff 0%,#fff 55%,var(--brand-50) 100%)}
 .pod-hero h1{font-family:'Archivo',sans-serif;font-stretch:76%;font-weight:900;text-transform:uppercase;font-size:clamp(30px,6vw,72px);line-height:1.02;margin:0}
@@ -141,10 +129,6 @@ body.pod-no-cart .pod-cart-only{display:none!important}
 
 /* responsive */
 @media (max-width:991px){
-  .pod-nav,.pod-header__actions .pod-btn--outline{display:none}
-  .pod-burger{display:block;margin-left:auto}
-  .pod-header .pod-container{gap:12px}
-  .pod-nav.open{display:flex;flex-direction:column;position:absolute;top:68px;left:0;right:0;background:#fff;padding:20px;border-bottom:1px solid var(--brand-100)}
   .pod-grid--3,.pod-grid--4,.pod-steps{grid-template-columns:1fr 1fr}
   .pod-step:after{display:none}
   .pod-footer__grid{grid-template-columns:1fr 1fr}
@@ -156,3 +140,91 @@ body.pod-no-cart .pod-cart-only{display:none!important}
   .pod-cta__box{flex-direction:column;text-align:center;padding:32px 22px}
   .pod-section{padding:64px 0}
 }
+
+/* ============================================================
+   LOGO CHỮ (tạm, khi chưa có logo)
+   ============================================================ */
+.pod-text-logo{font-family:'Archivo','Nunito Sans',sans-serif;font-weight:900;font-size:26px;letter-spacing:1px;text-transform:uppercase;color:#111!important;line-height:1}
+.pod-text-logo span{color:var(--brand-500)}
+.pod-text-logo--light{color:#fff!important}
+.pod-text-logo--light span{color:var(--brand-400)}
+
+/* NÚT ĐỔI NGÔN NGỮ (dùng dropdown sẵn có của header) */
+[data-lang]{cursor:pointer}
+[data-lang].is-active{font-weight:800}
+
+/* ============================================================
+   OUR SOLUTION — hình minh hoạ
+   ============================================================ */
+.pod-solution .pod-card{padding:36px 28px 34px}
+.pod-illus{height:170px;display:flex;align-items:center;justify-content:center;margin-bottom:6px}
+.pod-illus svg{height:100%;width:auto;max-width:100%}
+.pod-solution .pod-card h3{margin-top:18px}
+
+/* ============================================================
+   TRANG CHI TIẾT SẢN PHẨM (kiểu Lenful)
+   ============================================================ */
+.pdx{padding:28px 0 80px;color:var(--brand-900)}
+.pdx-back{display:inline-flex;align-items:center;gap:8px;background:#f1f5f9;color:var(--brand-900);border-radius:8px;padding:7px 14px;font-size:14px;font-weight:500;margin-bottom:16px}
+.pdx-back:hover{background:var(--brand-50);color:var(--brand-500)}
+.pdx-main{position:relative;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden;background:#fff;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center}
+.pdx-main img{max-width:100%;max-height:100%;object-fit:contain;transition:opacity .25s}
+.pdx-arrow{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:1px solid #cbd5e1;background:#fff;color:var(--brand-900);display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:2}
+.pdx-arrow:hover{border-color:var(--brand-500);color:var(--brand-500)}
+.pdx-arrow--prev{left:12px}.pdx-arrow--next{right:12px}
+.pdx-thumbs-head{display:flex;justify-content:space-between;align-items:center;margin:20px 0 10px;font-size:14px;font-weight:600}
+.pdx-thumbs-head span{color:var(--brand-500);font-weight:500;font-size:13px}
+.pdx-thumbs{display:flex;gap:8px;flex-wrap:wrap}
+.pdx-thumb{position:relative;width:64px;height:64px;border:1px solid #e2e8f0;border-radius:8px;overflow:hidden;cursor:pointer;background:#fff;padding:0}
+.pdx-thumb img{width:100%;height:100%;object-fit:cover}
+.pdx-thumb.active{border:2px solid var(--brand-700)}
+.pdx-thumb b{position:absolute;right:2px;bottom:2px;background:rgba(15,23,42,.75);color:#fff;font-size:10px;border-radius:3px;padding:0 4px}
+.pdx-info{padding-left:20px}
+.pdx-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.pdx-cat{color:var(--slate-500);font-size:14px}
+.pdx-pills{display:flex;gap:6px}
+.pdx-pill{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--brand-100);background:var(--brand-50);color:var(--brand-700);border-radius:6px;padding:3px 9px;font-size:12px;font-weight:600}
+.pdx-icon-btn{width:30px;height:30px;border:1px solid #e2e8f0;border-radius:6px;background:#fff;color:var(--brand-900);display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.pdx-icon-btn:hover{color:var(--brand-500)}
+.pdx h1{font-size:28px;font-weight:700;margin:4px 0 6px;color:var(--brand-900);font-family:inherit}
+.pdx-meta{font-size:12px;color:#94a3b8}
+.pdx-price{margin-top:16px;font-size:30px;font-weight:800}
+.pdx-price small{font-size:14px;font-weight:500;color:var(--slate-500);margin-left:6px}
+.pdx-note{font-size:12px;color:var(--slate-500);margin-top:2px}
+.pdx-tags{margin:14px 0 4px;display:flex;gap:12px;font-size:14px}
+.pdx-tags a{color:var(--brand-500)}
+.pdx-opt{margin-top:16px}
+.pdx-opt-label{font-size:14px;font-weight:600;margin-bottom:8px}
+.pdx-opt-label span{font-weight:400;color:var(--slate-500)}
+.pdx-opt-list{display:flex;flex-wrap:wrap;gap:8px}
+.pdx-opt-list button{min-width:58px;padding:7px 14px;border:1px solid #cbd5e1;border-radius:6px;background:#fff;color:var(--brand-900);font-size:14px;font-weight:500;cursor:pointer;transition:.15s}
+.pdx-opt-list button:hover{border-color:var(--brand-500)}
+.pdx-opt-list button.active{background:var(--brand-500);border-color:var(--brand-500);color:#fff}
+.pdx-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.pdx-actions .pod-btn{justify-content:center;padding:10px 14px;border-radius:6px;font-size:14px}
+.pdx-box{margin-top:14px;border:1px solid #e2e8f0;border-radius:10px;padding:14px 16px}
+.pdx-box-row{display:flex;justify-content:space-between;align-items:center;font-size:14px;padding:5px 0}
+.pdx-box-row i{color:var(--brand-500);width:18px}
+.pdx-box-row strong{font-weight:600}
+.pdx-box-row span{color:var(--slate-500)}
+.pdx-desc{margin-top:56px;border-top:1px solid #e2e8f0;padding-top:30px}
+.pdx-desc h2{font-size:20px;font-weight:700;margin-bottom:14px}
+.pdx-desc p,.pdx-desc li{color:var(--slate-600);line-height:1.8;font-size:15px}
+.pdx-toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);background:var(--brand-900);color:#fff;padding:10px 18px;border-radius:8px;font-size:14px;opacity:0;transition:.3s;z-index:200;pointer-events:none}
+.pdx-toast.show{opacity:1}
+@media (max-width:991px){.pdx-info{padding-left:0;margin-top:28px}}
+@media (max-width:480px){.pdx-actions{grid-template-columns:1fr}.pdx h1{font-size:23px}}
+
+/* ============================================================
+   SHOP SIDEBAR — chữ rõ hơn
+   ============================================================ */
+.shop__sidebar__categories ul li a,
+.shop__sidebar__price ul li a,
+.shop__sidebar__brand ul li a{color:#4b5563;font-weight:500}
+.shop__sidebar__categories ul li a:hover,
+.shop__sidebar__price ul li a:hover,
+.shop__sidebar__brand ul li a:hover{color:var(--brand-500)}
+.shop__sidebar__size label{color:#374151;border-color:#d1d5db}
+.shop__sidebar__tags a{color:#4b5563;background:#eef0f3}
+.shop__sidebar__search form input{color:#111;border-color:#d1d5db}
+.shop__sidebar__search form input::placeholder{color:#6b7280}
