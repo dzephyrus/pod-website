@@ -2,6 +2,14 @@
    CẤU HÌNH WEBSITE — chỉ cần sửa file này
    ===================================================================== */
 
+// Thông tin thương hiệu — đổi ở đây là cập nhật toàn bộ website + trang admin
+window.POD_SITE = {
+  brand: 'YOUR BRAND',          // tên đầy đủ (tiêu đề tab, nội dung)
+  logo: ['YOUR', 'BRAND'],      // logo chữ: phần 1 màu đen, phần 2 màu xanh
+  email: 'email@cuaban.com',
+  phone: '09xx xxx xxx'
+};
+
 // Link Messenger (nút "Nhắn tin" trên toàn website)
 window.POD_MESSENGER = 'https://m.me/TEN_PAGE_CUA_BAN';
 

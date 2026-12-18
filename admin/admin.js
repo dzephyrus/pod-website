@@ -12,6 +12,17 @@
   var FEATURED = [['best-sellers', 'Bán chạy'], ['new-arrivals', 'Mới về'], ['hot-sales', 'Nổi bật']];
   var LABELS = ['', 'New', 'Sale', 'Hot'];
 
+  // Thương hiệu từ js/pod-config.js
+  (function brand() {
+    var S = window.POD_SITE; if (!S) return;
+    var e = function (t) { return String(t || '').replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }); };
+    if (S.logo) Array.prototype.forEach.call(document.querySelectorAll('.login-logo'), function (el) { el.innerHTML = e(S.logo[0]) + '<span>' + e(S.logo[1]) + '</span>'; });
+    if (S.brand) {
+      document.title = 'Quản trị — ' + S.brand;
+      var t = document.querySelector('.topbar-site span'); if (t) t.textContent = S.brand;
+    }
+  })();
+
   function show(id) { ['login', 'reset', 'setup', 'app'].forEach(function (x) { $('#' + x).hidden = x !== id; }); }
 
   if (!CFG.url || !CFG.anonKey || !window.supabase) { show('setup'); return; }

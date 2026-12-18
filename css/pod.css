@@ -243,3 +243,11 @@ body.pod-no-cart .pod-cart-only{display:none!important}
 .header__menu ul li a{white-space:nowrap}
 html[lang="vi"] .header__menu ul li{margin-right:28px}
 @media (min-width:992px) and (max-width:1199px){html[lang="vi"] .header__menu ul li{margin-right:16px}}
+
+/* Trang liên hệ */
+.contact__text ul li p a{color:#3d3d3d}
+.contact__text ul li p a:hover{color:var(--brand-500)}
+.pod-contact-box{background:var(--brand-50);border-radius:14px;padding:44px 36px;text-align:center}
+.pod-contact-box > i{font-size:40px;color:var(--brand-500)}
+.pod-contact-box h3{font-weight:800;margin:14px 0 10px;color:var(--brand-900)}
+.pod-contact-box p{color:var(--slate-600);margin-bottom:24px}

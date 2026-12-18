@@ -47,6 +47,24 @@
     $('[data-lang]').removeClass('is-active').filter('[data-lang="' + lang + '"]').addClass('is-active');
     document.documentElement.lang = lang;
     try { localStorage.setItem('podLang', lang); } catch (e) {}
+    applyBrand();
+  }
+
+  /* ================= THƯƠNG HIỆU (từ js/pod-config.js) ================= */
+  function applyBrand() {
+    var S = window.POD_SITE; if (!S) return;
+    if (S.logo) $('.pod-text-logo').each(function () {
+      var light = $(this).hasClass('pod-text-logo--light');
+      $(this).html($('<i>').text(S.logo[0]).html() + '<span>' + $('<i>').text(S.logo[1] || '').html() + '</span>');
+      if (light) $(this).addClass('pod-text-logo--light');
+    });
+    if (S.brand && S.brand !== 'YOUR BRAND') {
+      document.title = document.title.replace(/YOUR BRAND/g, S.brand);
+      var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), n;
+      while ((n = w.nextNode())) if (n.nodeValue.indexOf('YOUR BRAND') >= 0) n.nodeValue = n.nodeValue.replace(/YOUR BRAND/g, S.brand);
+    }
+    if (S.email) $('.pod-email').text(S.email).filter('a').attr('href', 'mailto:' + S.email);
+    if (S.phone) $('.pod-phone').text(S.phone).filter('a').attr('href', 'tel:' + S.phone.replace(/[^0-9+]/g, ''));
   }
   window.podApplyLang = function () { applyLang(LANG); };
   window.podLang = function () { return LANG; };
@@ -212,7 +230,7 @@
       var p = d.products.filter(function (x) { return x.id === id; })[0] || d.products[0];
       if (!p) return;
       var cat = d.categories.filter(function (c) { return c.id === p.category; })[0] || { name: p.category };
-      document.title = p.name + ' | YOUR BRAND';
+      document.title = p.name + ' | ' + ((window.POD_SITE && window.POD_SITE.brand) || 'YOUR BRAND');
       var imgs = (p.images && p.images.length) ? p.images : ['img/product/product-1.jpg'];
       $pdx.find('.pdx-main img').attr('src', imgs[0]).attr('alt', p.name);
       $pdx.find('.pdx-thumbs').html(imgs.map(function (src, i) {
