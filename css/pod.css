@@ -253,3 +253,82 @@ html[lang="vi"] .header__menu ul li{margin-right:28px}
 .pod-contact-box p{color:var(--slate-600);margin-bottom:24px}
 /* Tạm ẩn bản đồ mẫu của template (địa chỉ ở Mỹ). Có địa chỉ thật thì xoá dòng này và thay iframe trong contact.html */
 .map{display:none}
+
+/* ============================================================
+   KHUNG RỘNG 1440px (header + nội dung)
+   ============================================================ */
+@media (min-width:1200px){
+  .container{max-width:1440px}
+}
+.pod-container{max-width:1440px}
+.pod-hero__showcase{max-width:1320px}
+.pod-cta__box{max-width:1200px}
+
+/* SHOP: 5 sản phẩm / hàng trên màn hình lớn */
+.pod-col5{position:relative;width:100%;padding-right:15px;padding-left:15px}
+@media (min-width:1200px){
+  .pod-col5{flex:0 0 20%;max-width:20%;padding-left:10px;padding-right:10px}
+  #pod-shop-grid{margin-left:-10px;margin-right:-10px}
+  #pod-shop-grid .product__item__pic{height:250px}
+}
+@media (max-width:575px){
+  #pod-shop-grid .col-6{padding-left:8px;padding-right:8px}
+  #pod-shop-grid .product__item__pic{height:200px}
+  #pod-shop-grid .product__item__text h6{font-size:14px}
+}
+
+/* Dropdown ngôn ngữ: canh mép phải để không tràn ngang khi khung rộng 1440 */
+.header__top__hover ul{left:auto!important;right:0}
+/* Menu 992–1199px: thu khoảng cách để không xuống dòng */
+@media (min-width:992px) and (max-width:1199px){
+  .header__menu ul li{margin-right:22px!important}
+  html[lang="vi"] .header__menu ul li{margin-right:12px!important}
+  html[lang="vi"] .header__menu ul li a{font-size:15px}
+}
+
+/* Dưới 992px: dùng menu ☰ (menu ngang không đủ chỗ) */
+@media (max-width:991px){
+  .header .header__menu{display:none}
+  .header .canvas__open{display:block!important;top:22px}
+  .header .header__nav__option{text-align:right}
+  .header .header__nav__option{padding-right:50px}
+}
+@media (min-width:768px) and (max-width:991px){
+  .header > .container{position:relative}
+  .header .canvas__open{position:absolute;right:15px;top:24px;margin:0}
+  .header .header__nav__option{padding:30px 55px 0 0}
+}
+
+/* Menu trượt (offcanvas) của template: bật cho cả 768–991px */
+@media (min-width:768px) and (max-width:991px){
+  .offcanvas-menu-overlay{position: fixed; left: 0; top: 0; height: 100%; width: 100%; background: rgba(0, 0, 0, 0.7); content: ""; z-index: 98; -webkit-transition: all, 0.5s; -o-transition: all, 0.5s; transition: all, 0.5s; visibility: hidden;}
+  .offcanvas-menu-overlay.active{visibility: visible;}
+  .offcanvas-menu-wrapper{position: fixed; left: -300px; width: 300px; height: 100%; background: #ffffff; padding: 50px 20px 30px 30px; display: block; z-index: 99; overflow-y: auto; -webkit-transition: all, 0.5s; -o-transition: all, 0.5s; transition: all, 0.5s; opacity: 0;}
+  .offcanvas-menu-wrapper.active{opacity: 1; left: 0;}
+  .offcanvas__menu{display: none;}
+  .slicknav_btn{display: none;}
+  .slicknav_menu{background: transparent; padding: 0; margin-bottom: 20px;}
+  .slicknav_nav ul{margin: 0;}
+  .slicknav_nav .slicknav_row,
+	.slicknav_nav a{padding: 7px 0; margin: 0; color: #111111; font-weight: 600;}
+  .slicknav_nav .slicknav_arrow{color: #111111;}
+  .slicknav_nav .slicknav_row:hover{border-radius: 0; background: transparent; color: #111111;}
+  .slicknav_nav a:hover{border-radius: 0; background: transparent; color: #111111;}
+  .slicknav_nav{display: block !important;}
+  .offcanvas__option{text-align: center; margin-bottom: 30px;}
+  .offcanvas__links{display: inline-block; margin-right: 25px;}
+  .offcanvas__links a{color: #111111; font-size: 13px; text-transform: uppercase; letter-spacing: 2px; margin-right: 16px; display: inline-block; font-weight: 600;}
+  .offcanvas__links a:last-child{margin-right: 0;}
+  .offcanvas__top__hover{display: inline-block; position: relative;}
+  .offcanvas__top__hover:hover ul{top: 24px; opacity: 1; visibility: visible;}
+  .offcanvas__top__hover span{color: #111111; font-size: 13px; text-transform: uppercase; letter-spacing: 2px; display: inline-block; cursor: pointer; font-weight: 600;}
+  .offcanvas__top__hover span i{font-size: 20px; position: relative; top: 3px; right: 2px;}
+  .offcanvas__top__hover ul{background: #111111; display: inline-block; padding: 2px 0; position: absolute; left: 0; top: 44px; opacity: 0; visibility: hidden; z-index: 3; -webkit-transition: all, 0.3s; -o-transition: all, 0.3s; transition: all, 0.3s;}
+  .offcanvas__top__hover ul li{list-style: none; font-size: 13px; color: #ffffff; padding: 2px 15px; cursor: pointer;}
+  .offcanvas__nav__option{text-align: center; margin-bottom: 25px;}
+  .offcanvas__nav__option a{display: inline-block; margin-right: 26px; position: relative;}
+  .offcanvas__nav__option a span{color: #0d0d0d; font-size: 11px; position: absolute; left: 5px; top: 8px;}
+  .offcanvas__nav__option a:last-child{margin-right: 0;}
+  .offcanvas__nav__option .price{font-size: 15px; color: #111111; font-weight: 700; display: inline-block; margin-left: -20px; position: relative; top: 3px;}
+  .offcanvas__text p{color: #111111; margin-bottom: 0;}
+}

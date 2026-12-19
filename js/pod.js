@@ -167,7 +167,7 @@
           if (q && (p.name + ' ' + (p.name_vi || '') + ' ' + (p.tags || []).join(' ')).toLowerCase().indexOf(q) < 0) return false;
           return true;
         });
-        $grid.html(list.length ? list.map(function (p) { return card(p, 'col-lg-4 col-md-6 col-sm-6'); }).join('')
+        $grid.html(list.length ? list.map(function (p) { return card(p, 'pod-col5 col-md-4 col-6'); }).join('')
           : '<div class="col-12 text-center" style="padding:60px 0">' + tx('No products found.', 'Không tìm thấy sản phẩm.') + '</div>');
         $('#pod-shop-count').html(LANG === 'vi' ? 'Hiển thị ' + list.length + ' sản phẩm' : 'Showing ' + list.length + ' products');
         $('#pod-shop-cats a').removeClass('pod-active').filter('[data-cat="' + state.cat + '"]').addClass('pod-active');
