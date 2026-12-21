@@ -67,6 +67,7 @@
       var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), n;
       while ((n = w.nextNode())) if (n.nodeValue.indexOf('YOUR BRAND') >= 0) n.nodeValue = n.nodeValue.replace(/YOUR BRAND/g, S.brand);
     }
+    $('.pod-year').text(new Date().getFullYear());
     if (S.email) $('.pod-email').text(S.email).filter('a').attr('href', 'mailto:' + S.email);
     if (S.phone) $('.pod-phone').text(S.phone).filter('a').attr('href', 'tel:' + S.phone.replace(/[^0-9+]/g, ''));
   }
