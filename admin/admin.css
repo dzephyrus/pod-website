@@ -190,3 +190,5 @@ tr:hover .row-actions{visibility:visible}
   .tablenav .search input{flex:1;width:auto}
   .opt-grid{grid-template-columns:1fr}
 }
+
+.login-logo img{height:44px;width:auto;display:inline-block}

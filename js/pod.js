@@ -53,10 +53,14 @@
   /* ================= THƯƠNG HIỆU (từ js/pod-config.js) ================= */
   function applyBrand() {
     var S = window.POD_SITE; if (!S) return;
-    if (S.logo) $('.pod-text-logo').each(function () {
+    $('.pod-text-logo').each(function () {
       var light = $(this).hasClass('pod-text-logo--light');
-      $(this).html($('<i>').text(S.logo[0]).html() + '<span>' + $('<i>').text(S.logo[1] || '').html() + '</span>');
-      if (light) $(this).addClass('pod-text-logo--light');
+      var src = light ? (S.logoImgLight || S.logoImg) : S.logoImg;
+      if (src) {
+        $(this).addClass('has-img').html('<img src="' + src + '" alt="' + $('<i>').text(S.brand || '').html() + '">');
+      } else if (S.logo) {
+        $(this).html($('<i>').text(S.logo[0]).html() + '<span>' + $('<i>').text(S.logo[1] || '').html() + '</span>');
+      }
     });
     if (S.brand && S.brand !== 'YOUR BRAND') {
       document.title = document.title.replace(/YOUR BRAND/g, S.brand);

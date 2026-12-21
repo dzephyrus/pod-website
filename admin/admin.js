@@ -16,7 +16,10 @@
   (function brand() {
     var S = window.POD_SITE; if (!S) return;
     var e = function (t) { return String(t || '').replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }); };
-    if (S.logo) Array.prototype.forEach.call(document.querySelectorAll('.login-logo'), function (el) { el.innerHTML = e(S.logo[0]) + '<span>' + e(S.logo[1]) + '</span>'; });
+    Array.prototype.forEach.call(document.querySelectorAll('.login-logo'), function (el) {
+      if (S.logoImg) el.innerHTML = '<img src="../' + e(S.logoImg) + '" alt="' + e(S.brand) + '">';
+      else if (S.logo) el.innerHTML = e(S.logo[0]) + '<span>' + e(S.logo[1]) + '</span>';
+    });
     if (S.brand) {
       document.title = 'Quản trị — ' + S.brand;
       var t = document.querySelector('.topbar-site span'); if (t) t.textContent = S.brand;

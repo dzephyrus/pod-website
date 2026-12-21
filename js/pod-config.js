@@ -4,8 +4,10 @@
 
 // Thông tin thương hiệu — đổi ở đây là cập nhật toàn bộ website + trang admin
 window.POD_SITE = {
-  brand: 'YOUR BRAND',          // tên đầy đủ (tiêu đề tab, nội dung)
-  logo: ['YOUR', 'BRAND'],      // logo chữ: phần 1 màu đen, phần 2 màu xanh
+  brand: 'DIVINE POD',          // tên đầy đủ (tiêu đề tab, nội dung)
+  logoImg: 'img/logo-divine.png',            // logo ảnh (nền sáng). Để '' thì dùng logo chữ bên dưới
+  logoImgLight: 'img/logo-divine-light.png', // logo ảnh màu trắng (footer nền tối)
+  logo: ['DIVINE', 'POD'],      // logo chữ dự phòng: phần 1 màu đen, phần 2 màu xanh
   email: 'email@cuaban.com',
   phone: '09xx xxx xxx'
 };
